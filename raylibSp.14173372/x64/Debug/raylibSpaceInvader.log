@@ -1,0 +1,36 @@
+﻿  alien.cpp
+  block.cpp
+D:\Projects C++\VisualStudioProject\raylibSpaceInvader\block.cpp(10,36): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+D:\Projects C++\VisualStudioProject\raylibSpaceInvader\block.cpp(10,24): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  game.cpp
+D:\Projects C++\VisualStudioProject\raylibSpaceInvader\game.h(44,52): warning C4305: 'initializing': truncation from 'double' to 'const float'
+  (compiling source file 'game.cpp')
+  
+D:\Projects C++\VisualStudioProject\raylibSpaceInvader\game.cpp(51,27): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+D:\Projects C++\VisualStudioProject\raylibSpaceInvader\game.cpp(52,45): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+D:\Projects C++\VisualStudioProject\raylibSpaceInvader\game.cpp(131,20): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\Projects C++\VisualStudioProject\raylibSpaceInvader\game.cpp(132,12): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+D:\Projects C++\VisualStudioProject\raylibSpaceInvader\game.cpp(165,12): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+D:\Projects C++\VisualStudioProject\raylibSpaceInvader\game.cpp(166,12): warning C4244: 'initializing': conversion from 'int' to 'float', possible loss of data
+D:\Projects C++\VisualStudioProject\raylibSpaceInvader\game.cpp(205,53): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+D:\Projects C++\VisualStudioProject\raylibSpaceInvader\game.cpp(209,31): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+D:\Projects C++\VisualStudioProject\raylibSpaceInvader\game.cpp(358,43): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+  laser.cpp
+D:\Projects C++\VisualStudioProject\raylibSpaceInvader\laser.cpp(18,37): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+D:\Projects C++\VisualStudioProject\raylibSpaceInvader\laser.cpp(18,25): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  main.cpp
+D:\Projects C++\VisualStudioProject\raylibSpaceInvader\game.h(44,52): warning C4305: 'initializing': truncation from 'double' to 'const float'
+  (compiling source file 'main.cpp')
+  
+D:\Projects C++\VisualStudioProject\raylibSpaceInvader\main.cpp(8,19): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  mysteryship.cpp
+D:\Projects C++\VisualStudioProject\raylibSpaceInvader\mysteryship.cpp(26,47): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+  obstacle.cpp
+  spaceship.cpp
+D:\Projects C++\VisualStudioProject\raylibSpaceInvader\spaceship.cpp(7,48): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+D:\Projects C++\VisualStudioProject\raylibSpaceInvader\spaceship.cpp(37,47): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+D:\Projects C++\VisualStudioProject\raylibSpaceInvader\spaceship.cpp(59,48): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+  Generating Code...
+  raylibSpaceInvader.vcxproj -> D:\Projects C++\VisualStudioProject\raylibSpaceInvader\x64\Debug\raylibSpaceInvader.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.

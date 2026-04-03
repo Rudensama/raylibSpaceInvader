@@ -1,0 +1,3 @@
+D:\Projects C++\VisualStudioProject\raylibSpaceInvader\x64\Debug\raylib.dll
+D:\Projects C++\VisualStudioProject\raylibSpaceInvader\x64\Debug\glfw3.dll
+D:\Projects C++\VisualStudioProject\raylibSpaceInvader\raylibSp.14173372\x64\Debug\raylibSp.2CB46DBD.Up2Date
